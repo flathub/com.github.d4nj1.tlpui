@@ -1,7 +1,7 @@
 app-id: com.github.d4nj1.tlpui
 command: tlpui
 runtime: org.gnome.Platform
-runtime-version: '50'
+runtime-version: '51'
 sdk: org.gnome.Sdk
 finish-args:
   - --socket=wayland
@@ -48,11 +48,11 @@ modules:
       - type: file
         path: host-exec-wrapper.sh
       - type: file
-        url: https://raw.githubusercontent.com/d4nj1/TLPUI/tlpui-1.10.1/AppImage/com.github.d4nj1.tlpui.appdata.xml
-        sha256: bbfb2102f897480ad4fa5c8f53cba53e3f9e3963065947f978b0a1fb093afb09
+        url: https://raw.githubusercontent.com/d4nj1/TLPUI/tlpui-1.11.0/AppImage/com.github.d4nj1.tlpui.appdata.xml
+        sha256: a070366b2a2730bf2e45bed013c3c2432c4ca096b74c0f6a97d94b7695fdc92f
       - type: file
-        url: https://raw.githubusercontent.com/d4nj1/TLPUI/tlpui-1.10.1/tlpui.desktop
+        url: https://raw.githubusercontent.com/d4nj1/TLPUI/tlpui-1.11.0/tlpui.desktop
         sha256: cc944a6b19fc2e71a215ebda7541b97f28db715849c54fd648f805f004e1c687
       - type: archive
-        url: https://files.pythonhosted.org/packages/57/de/687534b89231f76a1094ed99747ae01ec6f3826f2cd8c7c3b60d0a2c4b52/tlp_ui-1.10.1.tar.gz
-        sha256: 824eb9a378360829f9f31dd3792cf13bdc4444eff3a502a364e96e44c8d18938
+        url: https://files.pythonhosted.org/packages/9c/36/74821d6efa05491d49aa93c3771eb4d6b94f113a52835da71d6ca1fd7f19/tlp_ui-1.11.0.tar.gz
+        sha256: 146d5e23438e373d6beab51dec2d66a0bf55970d41473dccc4f162c5a1ea885a
